@@ -50,7 +50,7 @@ Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE
 29 | id-pe-autonomousSysIds-v2 | [RFC 8360](https://datatracker.ietf.org/doc/rfc8360) | 🔴
 30 | id-pe-mudsigner | [RFC 8520](https://datatracker.ietf.org/doc/rfc8520) | 🔴
 31 | id-pe-acmeIdentifier | [RFC 8737](https://datatracker.ietf.org/doc/rfc8737) | 🔴
-32 | id-pe-masa-url | [RFC 8995](https://datatracker.ietf.org/doc/rfc8995) | 🔴
+32 | id-pe-masa-url | [RFC 8995](https://datatracker.ietf.org/doc/rfc8995) | 🔴 | 👍 | #708
 33 | id-pe-eJWTClaimConstraints | [RFC 9118](https://datatracker.ietf.org/doc/rfc9118) | 🔴
 34 | id-pe-nftypes | [RFC 9310](https://datatracker.ietf.org/doc/rfc9310) | 🔴
 35 | id-pe-cmw | [RFC-ietf-rats-msg-wrap-22, Section 4.4](https://www.iana.org/go/draft-ietf-rats-msg-wrap-22#section-4.4) | 🔴
