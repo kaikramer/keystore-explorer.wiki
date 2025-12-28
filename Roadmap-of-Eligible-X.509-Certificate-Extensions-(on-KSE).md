@@ -1,6 +1,6 @@
 > [!NOTE]
 >Here is a wiki page about the _"Roadmap of Eligible X.509 Certificate extensions (on KSE)"_, first initiated into:
->- [GH-688](https://github.com/kaikramer/keystore-explorer/issues/688)
+>- [[Cert. Ext.][Wanted feature] Request to decode all the 'PKIX certificate extensions' [id-pe] (1.3.6.1.5.5.7.1.x OID) certificate extension values #688](https://github.com/kaikramer/keystore-explorer/issues/688)
 
 > [!TIP]
 You can modify, add, update any part in order to plan the Roadmap of KSE.
@@ -20,8 +20,8 @@ Symbol | Meaning
 Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE <br>_(qualified for inclusion)_ | PR <br>or Internal Ref.
 --- | --- | --- | :---: | :---: | ---
 1 | id-pe-authorityInfoAccess | [RFC 2459](https://datatracker.ietf.org/doc/rfc2459) | 🔷 <br>_(only up to `1.3.6.1.5.5.7.48.5`)_<br>[_see table below_](#id-pe-authorityinfoaccess-or-id-pe-subjectinfoaccess-136155748) | 👍 
-2 | id-pe-biometricInfo | [RFC 3039](https://datatracker.ietf.org/doc/rfc3039) | ✅ |  -
-3 | id-pe-qcStatements | [RFC 3039](https://datatracker.ietf.org/doc/rfc3039) | 🔷 <br>_(only up to `0.4.0.1862.1.6`)_ | 👍 
+2 | id-pe-biometricInfo | ~RFC 3039~ [RFC 3739](https://datatracker.ietf.org/doc/rfc3739) | ✅ |  -
+3 | id-pe-qcStatements | ~RFC 3039~ [RFC 3739](https://datatracker.ietf.org/doc/rfc3739) | 🔷 <br>_(only up to `0.4.0.1862.1.6`)_ | 👍 
 4 | id-pe-ac-auditIdentity | [RFC 3281](https://datatracker.ietf.org/doc/rfc3281) | 🔴
 5 | id-pe-ac-targeting | [Reserved and Obsolete] | 🔴 | 👎 
 6 | id-pe-aaControls | [RFC 3281](https://datatracker.ietf.org/doc/rfc3281) | 🔴
@@ -50,7 +50,7 @@ Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE
 29 | id-pe-autonomousSysIds-v2 | [RFC 8360](https://datatracker.ietf.org/doc/rfc8360) | 🔴
 30 | id-pe-mudsigner | [RFC 8520](https://datatracker.ietf.org/doc/rfc8520) | 🔴
 31 | id-pe-acmeIdentifier | [RFC 8737](https://datatracker.ietf.org/doc/rfc8737) | 🔴
-32 | id-pe-masa-url | [RFC 8995](https://datatracker.ietf.org/doc/rfc8995) | 🔴 | 👍 | #708
+32 | id-pe-masa-url | [RFC 8995](https://datatracker.ietf.org/doc/rfc8995) | 🔴 | 👍 | [#708](https://github.com/kaikramer/keystore-explorer/pull/708)
 33 | id-pe-eJWTClaimConstraints | [RFC 9118](https://datatracker.ietf.org/doc/rfc9118) | 🔴
 34 | id-pe-nftypes | [RFC 9310](https://datatracker.ietf.org/doc/rfc9310) | 🔴
 35 | id-pe-cmw | [RFC-ietf-rats-msg-wrap-22, Section 4.4](https://www.iana.org/go/draft-ietf-rats-msg-wrap-22#section-4.4) | 🔴
