@@ -1,12 +1,11 @@
-# Roadmap of Eligible X.509 Certificate Extensions (on KSE)
-
-Here is a wiki page about the _"Roadmap of Eligible X.509 Certificate extensions (on KSE)"_, first initiated into:
-- [GH-688](https://github.com/kaikramer/keystore-explorer/issues/688)
+> [!NOTE]
+>Here is a wiki page about the _"Roadmap of Eligible X.509 Certificate extensions (on KSE)"_, first initiated into:
+>- [GH-688](https://github.com/kaikramer/keystore-explorer/issues/688)
 
 > [!TIP]
 You can modify, add, update any part in order to plan the Roadmap of KSE.
 
-## Legend for all tables
+# Legend for all tables
 
 Symbol | Meaning
 :---: | ---
@@ -16,7 +15,7 @@ Symbol | Meaning
 👍 | qualified for inclusion
 👎 | not qualified for inclusion
 
-## PKIX Certificate Extension (`1.3.6.1.5.5.7.1.*`)
+# PKIX Certificate Extension (`1.3.6.1.5.5.7.1.*`)
 
 Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE <br>_(qualified for inclusion)_ | PR <br>or Internal Ref.
 --- | --- | --- | :---: | :---: | ---
@@ -30,7 +29,7 @@ Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE
 8 | id-pe-autonomousSysIds | [RFC 3779](https://datatracker.ietf.org/doc/rfc3779) | 🔴
 9 | id-pe-sbgp-routerIdentifier | [Reserved and Obsolete] | 🔴 | 👎 
 10 | id-pe-ac-proxying | [RFC 3281](https://datatracker.ietf.org/doc/rfc3281) | 🔴
-11 | id-pe-subjectInfoAccess | [RFC 3280](https://datatracker.ietf.org/doc/rfc3280) | 🔷 <br>_(only up to `1.3.6.1.5.5.7.48.5`)_<br>_see table below_ | 👍
+11 | id-pe-subjectInfoAccess | [RFC 3280](https://datatracker.ietf.org/doc/rfc3280) | 🔷 <br>_(only up to `1.3.6.1.5.5.7.48.5`)_<br>[_see table below_](#id-pe-authorityinfoaccess-or-id-pe-subjectinfoaccess-136155748) | 👍
 12 | id-pe-logotype | [RFC 9399](https://datatracker.ietf.org/doc/rfc9399) | ✅ or 🔷| -
 13 | id-pe-wlanSSID | [RFC 4334](https://datatracker.ietf.org/doc/rfc4334) | 🔴
 14 | id-pe-proxyCertInfo | [RFC 3820](https://datatracker.ietf.org/doc/rfc3820) | 🔴
@@ -59,7 +58,7 @@ Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE
 
 _(Ref. https://www.iana.org/assignments/smi-numbers/smi-numbers.xhtml#smi-numbers-1.3.6.1.5.5.7.1)_
 
-### `id-pe-authorityInfoAccess` or `id-pe-subjectInfoAccess` (`1.3.6.1.5.5.7.48.*`)
+## `id-pe-authorityInfoAccess` or `id-pe-subjectInfoAccess` (`1.3.6.1.5.5.7.48.*`)
 
 Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE <br>_(qualified for inclusion)_ 
 --- | --- | --- | :---: | :---:
