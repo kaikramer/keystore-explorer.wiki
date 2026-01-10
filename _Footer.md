@@ -1,2 +1,2 @@
 ***
-— _[KSE Wiki Home](https://github.com/kaikramer/keystore-explorer)_ —
+· [_KSE Home_](https://github.com/kaikramer/keystore-explorer) · [_KSE Wiki Home_](https://github.com/kaikramer/keystore-explorer/wiki) ·
