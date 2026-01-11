@@ -37,7 +37,7 @@ Decimal | Description | Reference | Supported in KSE _(5.6.0)_ | Eligible on KSE
 16 | id-pe-warranty | [RFC 4059](https://datatracker.ietf.org/doc/rfc4059) | 🔴
 17 | id-pe-sim | [Reserved and Obsolete] | 🔴 | 👎 
 18 | id-pe-cmsContentConstraints | [RFC 6010](https://datatracker.ietf.org/doc/rfc6010) | 🔴
-19 | id-pe-otherCerts | [RFC 5697](https://datatracker.ietf.org/doc/rfc5697) | 🔴
+19 | id-pe-otherCerts | [RFC 5697](https://datatracker.ietf.org/doc/rfc5697)<br>[RFC 5055](https://datatracker.ietf.org/doc/rfc5055/) | 🔴
 20 | id-pe-wrappedApexContinKey | [RFC 5934](https://datatracker.ietf.org/doc/rfc5934) | 🔴
 21 | id-pe-clearanceConstraints | [RFC 5913](https://datatracker.ietf.org/doc/rfc5913) | 🔴
 22 | id-pe-skiSemantics | [Reserved and Obsolete] | 🔴 | 👎 
